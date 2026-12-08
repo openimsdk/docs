@@ -14,7 +14,7 @@ const productIcons = {
 } as const
 
 const developerIcons = {
-  "https://docs.openim.io/zh-Hans/": BookOpen,
+  "https://docs.openim.io": BookOpen,
   "/sdk": Code2,
   "/resources": GraduationCap,
 } as const

@@ -5,7 +5,7 @@ import { Github, MessageCircle } from "lucide-react"
 const footerGroups = [
   { title: "产品", links: [{ label: "企业即时通讯", href: "/product#enterprise-im" }, { label: "即时通讯 SDK", href: "/sdk" }, { label: "商业版", href: "/enterprise" }] },
   { title: "解决方案", links: [{ label: "私有化部署", href: "/product#private-deployment" }, { label: "国产化适配", href: "/localization" }, { label: "业务系统集成", href: "/product#system-integration" }] },
-  { title: "开发者", links: [{ label: "开发文档", href: "https://docs.openim.io" }, { label: "API 文档", href: "https://docs.openim.io/restapi/apis/introduction" }, { label: "GitHub", href: "https://github.com/openimsdk" }] },
+  { title: "开发者", links: [{ label: "开发文档", href: "https://docs.openim.io" }, { label: "API 文档", href: "https://docs.openim.io/zh/platform-api/overview" }, { label: "GitHub", href: "https://github.com/openimsdk" }] },
   { title: "联系", links: [{ label: "免费试用", href: "/enterprise#contact" }, { label: "商务邮箱", href: "mailto:contact@openim.io" }, { label: "社区支持", href: "/community#open-source" }] },
 ]
 

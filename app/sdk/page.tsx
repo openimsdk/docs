@@ -35,7 +35,7 @@ const apiGroups = [
     title: "REST API",
     description: "通过 HTTP 接口管理用户、群组和业务消息。",
     items: ["创建群组与推送消息", "用户管理与权限控制", "JSON 数据与标准 HTTP 协议"],
-    href: "https://docs.openim.io/zh-Hans/restapi/apis/introduction",
+    href: "https://docs.openim.io/zh/platform-api/overview",
     linkLabel: "查看 API 文档",
   },
   {
@@ -43,12 +43,12 @@ const apiGroups = [
     title: "Webhook 回调",
     description: "接收消息、用户和群组事件，连接企业业务逻辑。",
     items: ["消息发送前后回调", "用户上线与离线通知", "群组事件与自定义处理"],
-    href: "https://docs.openim.io/zh-Hans/restapi/webhooks/introduction",
+    href: "https://docs.openim.io/zh/platform-api/webhooks/overview",
     linkLabel: "查看 Webhook 文档",
   },
 ] as const
 
-const docsHref = "https://docs.openim.io/zh-hans/sdks/introduction"
+const docsHref = "https://docs.openim.io"
 
 export default function SDKPage() {
   return (

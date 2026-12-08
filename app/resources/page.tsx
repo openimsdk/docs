@@ -21,10 +21,10 @@ const bilibiliSpaceUrl = "https://space.bilibili.com/3546742869986240"
 const bilibiliUserId = 3546742869986240
 
 const documentLinks = [
-  { title: "快速开始指南", description: "SDK 接入与基础配置", href: "https://docs.openim.io/zh-hans/sdks/quickstart", tag: "入门" },
-  { title: "API 参考文档", description: "接口、参数和返回值说明", href: "https://docs.openim.io/restapi/apis/introduction", tag: "API" },
-  { title: "服务端部署指南", description: "服务端安装与部署说明", href: "https://docs.openim.io/zh-hans/sdks/quickstart", tag: "部署" },
-  { title: "客户端集成指南", description: "多端 SDK 集成说明", href: "https://docs.openim.io/zh-hans/sdks/quickstart", tag: "集成" },
+  { title: "快速开始指南", description: "SDK 接入与基础配置", href: "https://docs.openim.io/zh/docs/guides/getting-started/overview", tag: "入门" },
+  { title: "API 参考文档", description: "接口、参数和返回值说明", href: "https://docs.openim.io/zh/platform-api/overview", tag: "API" },
+  { title: "服务端部署指南", description: "服务端安装与部署说明", href: "https://docs.openim.io/zh/docs/guides/deployment", tag: "部署" },
+  { title: "客户端集成指南", description: "多端 SDK 集成说明", href: "https://docs.openim.io/zh/docs/guides/integration", tag: "集成" },
 ] as const
 
 const fallbackVideoTutorials = [
@@ -112,7 +112,7 @@ const articles = [
 const quickLinks = [
   { icon: Github, title: "GitHub 仓库", description: "源码、Issue 与 Pull Request", href: "https://github.com/openimsdk" },
   { icon: BookOpen, title: "官方文档", description: "SDK、API 与部署文档", href: "https://docs.openim.io" },
-  { icon: FolderOpen, title: "示例项目", description: "多端示例与 Demo", href: "https://docs.openim.io/zh-Hans/sdks/quickstart" },
+  { icon: FolderOpen, title: "示例项目", description: "多端示例与 Demo", href: "https://docs.openim.io" },
 ] as const
 
 export default async function ResourcesPage() {
