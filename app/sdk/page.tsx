@@ -48,7 +48,7 @@ const apiGroups = [
   },
 ] as const
 
-const docsHref = "https://docs.openim.io"
+const docsHref = "https://docs.openim.io/zh"
 
 export default function SDKPage() {
   return (
@@ -97,7 +97,7 @@ export default function SDKPage() {
       <FinalCta
         title="将 OpenIM 接入你的业务系统"
         description="查看 SDK 与 API 文档，或联系我们了解商业版集成方案。"
-        primaryAction={{ label: "开发文档", href: "https://docs.openim.io", external: true }}
+        primaryAction={{ label: "开发文档", href: "https://docs.openim.io/zh", external: true }}
         secondaryActions={[
           { label: "访问 GitHub", href: "https://github.com/openimsdk", external: true },
         ]}

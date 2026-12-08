@@ -28,7 +28,7 @@ export const productNavItems = [
 export const developerNavItems = [
   {
     label: "文档",
-    href: "https://docs.openim.io",
+    href: "https://docs.openim.io/zh",
     description: "开发指南、API 与部署文档",
     external: true,
   },

@@ -122,7 +122,7 @@ export function FinalCta({
   primaryAction = { label: "免费试用", href: "/enterprise#contact" },
   secondaryActions = [
     { label: "联系商务", href: "mailto:contact@openim.io?subject=OpenIM%20商务咨询" },
-    { label: "开发文档", href: "https://docs.openim.io", external: true },
+    { label: "开发文档", href: "https://docs.openim.io/zh", external: true },
   ],
   id,
 }: {

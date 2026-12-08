@@ -144,7 +144,7 @@ export default async function CommunityPage() {
         description="查看源码、参与贡献，或加入微信社区交流 SDK 接入与服务端部署。"
         primaryAction={{ label: "查看 GitHub", href: "https://github.com/openimsdk", external: true }}
         secondaryActions={[
-          { label: "查看开发文档", href: "https://docs.openim.io", external: true },
+          { label: "查看开发文档", href: "https://docs.openim.io/zh", external: true },
         ]}
       />
       <Footer />

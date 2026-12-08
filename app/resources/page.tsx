@@ -111,8 +111,8 @@ const articles = [
 
 const quickLinks = [
   { icon: Github, title: "GitHub 仓库", description: "源码、Issue 与 Pull Request", href: "https://github.com/openimsdk" },
-  { icon: BookOpen, title: "官方文档", description: "SDK、API 与部署文档", href: "https://docs.openim.io" },
-  { icon: FolderOpen, title: "示例项目", description: "多端示例与 Demo", href: "https://docs.openim.io" },
+  { icon: BookOpen, title: "官方文档", description: "SDK、API 与部署文档", href: "https://docs.openim.io/zh" },
+  { icon: FolderOpen, title: "示例项目", description: "多端示例与 Demo", href: "https://docs.openim.io/zh" },
 ] as const
 
 export default async function ResourcesPage() {
@@ -122,7 +122,7 @@ export default async function ResourcesPage() {
     <div className="reference-site-page min-h-screen bg-white">
       <Header variant="home" />
       <main className="pt-[72px]">
-        <ReferenceHero eyebrow="OPENIM 教程" title="从接入到部署的开发教程" description="提供 SDK、API、部署文档、示例项目和视频教程，帮助开发者完成集成与上线。" actions={<><Button size="lg" asChild className="home-hero-primary h-12 rounded-xl px-6 text-white"><a href="https://docs.openim.io" target="_blank" rel="noopener noreferrer">查看开发文档</a></Button><Button size="lg" variant="outline" asChild className="home-hero-secondary h-12 rounded-xl px-6 text-white"><a href="https://github.com/openimsdk" target="_blank" rel="noopener noreferrer">查看 GitHub</a></Button></>} />
+        <ReferenceHero eyebrow="OPENIM 教程" title="从接入到部署的开发教程" description="提供 SDK、API、部署文档、示例项目和视频教程，帮助开发者完成集成与上线。" actions={<><Button size="lg" asChild className="home-hero-primary h-12 rounded-xl px-6 text-white"><a href="https://docs.openim.io/zh" target="_blank" rel="noopener noreferrer">查看开发文档</a></Button><Button size="lg" variant="outline" asChild className="home-hero-secondary h-12 rounded-xl px-6 text-white"><a href="https://github.com/openimsdk" target="_blank" rel="noopener noreferrer">查看 GitHub</a></Button></>} />
         {/*
           <div className="hero-grid absolute inset-0 opacity-50" />
           <PageContainer className="relative grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
@@ -132,7 +132,7 @@ export default async function ResourcesPage() {
               <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">提供 SDK、API、部署文档、示例项目和视频教程，帮助开发者完成集成与上线。</p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Button size="lg" asChild className="h-12 rounded-lg bg-cyan-400 px-6 text-slate-950 hover:bg-cyan-300">
-                  <a href="https://docs.openim.io" target="_blank" rel="noopener noreferrer">查看开发文档</a>
+                  <a href="https://docs.openim.io/zh" target="_blank" rel="noopener noreferrer">查看开发文档</a>
                 </Button>
                 <Button size="lg" variant="outline" asChild className="h-12 rounded-lg border-slate-600 bg-transparent px-6 text-white hover:bg-slate-900 hover:text-white">
                   <a href="https://github.com/openimsdk" target="_blank" rel="noopener noreferrer">查看 GitHub</a>
@@ -228,7 +228,7 @@ export default async function ResourcesPage() {
       <FinalCta
         title="从文档或源码开始"
         description="查看快速开始、多端 SDK 与 REST API，完成第一次 OpenIM 接入。"
-        primaryAction={{ label: "查看开发文档", href: "https://docs.openim.io", external: true }}
+        primaryAction={{ label: "查看开发文档", href: "https://docs.openim.io/zh", external: true }}
         secondaryActions={[{ label: "查看 GitHub 源码", href: "https://github.com/openimsdk", external: true }]}
       />
       <Footer />

@@ -146,7 +146,7 @@ export default function HomePage() {
       description="提供用户规模、部署环境和客户端需求，获取版本建议与部署方案。"
       primaryAction={{ label: "免费试用", href: "/enterprise#contact" }}
       secondaryActions={[
-        { label: "开发文档", href: "https://docs.openim.io", external: true },
+        { label: "开发文档", href: "https://docs.openim.io/zh", external: true },
       ]}
     />
     <Footer />

@@ -15,6 +15,14 @@ Create a local `.env.local` from `.env.example` when deployment-specific values 
 
 服务器需要 Docker Engine 和 Docker Compose v2。使用多阶段构建和 Next.js standalone，容器以非 root 用户运行，无需在服务器额外安装 Node.js 或 pnpm。
 
+以后更新并启动服务时，在仓库根目录执行：
+
+```bash
+./deploy.sh
+```
+
+脚本会先执行 `git pull --ff-only`，再执行 `docker compose up -d --build`。
+
 ```bash
 cp .env.example .env
 # 编辑 .env，设置官网域名、站点验证信息和邮件服务配置
